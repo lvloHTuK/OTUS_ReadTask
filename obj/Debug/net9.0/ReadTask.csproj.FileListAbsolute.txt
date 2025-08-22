@@ -1,0 +1,15 @@
+C:\Programming\ProjectFromNullDefenders\Domain\ReadTask\bin\Debug\net9.0\ReadTask.exe
+C:\Programming\ProjectFromNullDefenders\Domain\ReadTask\bin\Debug\net9.0\ReadTask.deps.json
+C:\Programming\ProjectFromNullDefenders\Domain\ReadTask\bin\Debug\net9.0\ReadTask.runtimeconfig.json
+C:\Programming\ProjectFromNullDefenders\Domain\ReadTask\bin\Debug\net9.0\ReadTask.dll
+C:\Programming\ProjectFromNullDefenders\Domain\ReadTask\bin\Debug\net9.0\ReadTask.pdb
+C:\Programming\ProjectFromNullDefenders\Domain\ReadTask\obj\Debug\net9.0\ReadTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programming\ProjectFromNullDefenders\Domain\ReadTask\obj\Debug\net9.0\ReadTask.AssemblyInfoInputs.cache
+C:\Programming\ProjectFromNullDefenders\Domain\ReadTask\obj\Debug\net9.0\ReadTask.AssemblyInfo.cs
+C:\Programming\ProjectFromNullDefenders\Domain\ReadTask\obj\Debug\net9.0\ReadTask.csproj.CoreCompileInputs.cache
+C:\Programming\ProjectFromNullDefenders\Domain\ReadTask\obj\Debug\net9.0\ReadTask.sourcelink.json
+C:\Programming\ProjectFromNullDefenders\Domain\ReadTask\obj\Debug\net9.0\ReadTask.dll
+C:\Programming\ProjectFromNullDefenders\Domain\ReadTask\obj\Debug\net9.0\refint\ReadTask.dll
+C:\Programming\ProjectFromNullDefenders\Domain\ReadTask\obj\Debug\net9.0\ReadTask.pdb
+C:\Programming\ProjectFromNullDefenders\Domain\ReadTask\obj\Debug\net9.0\ReadTask.genruntimeconfig.cache
+C:\Programming\ProjectFromNullDefenders\Domain\ReadTask\obj\Debug\net9.0\ref\ReadTask.dll
